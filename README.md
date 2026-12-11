@@ -31,13 +31,24 @@ Privacy, cryptography and Web3 are what drive me: I build anonymous, decentraliz
 <table>
 <tr><td>
 
-### <img src="https://api.iconify.design/lucide/atom.svg?color=%236366f1&width=20" height="20" /> &nbsp;Post-quantum Layer-1 blockchain with an AI core &nbsp;<sub>— under NDA</sub>
+### <img src="https://api.iconify.design/lucide/atom.svg?color=%236366f1&width=20" height="20" /> &nbsp;QSN — post-quantum Layer-1 blockchain &nbsp;<sub>— public testnet</sub>
 
-A production-ready **Layer-1 blockchain written from scratch in Rust**: post-quantum signatures, its own virtual machine, native cross-chain bridges and an **AI engine built into the network** for routing and analytics. The whole stack is mine — core node, explorer, web, desktop and native Android wallets.
+A **Layer-1 blockchain written from scratch in Rust**: post-quantum transaction signatures, three virtual machines (its own QVM, EVM for Solidity, TVM for FunC and Tact) and a neural module that tunes the block limit. The whole stack is mine — core node, explorer, web, desktop and native Android wallets.
 
-<img src="https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/75,000+_TPS-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/2–5s_finality-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/CRYSTALS–Dilithium_·_Kyber-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Own_VM-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/AI_core-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Kotlin_·_Compose-0f172a?style=flat-square&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/14,469_TPS_peak,_PQ_signed-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/~3s_blocks-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/CRYSTALS–Dilithium-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/QVM_·_EVM_·_TVM-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Neural_module-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Kotlin_·_Compose-0f172a?style=flat-square&logo=kotlin&logoColor=white" />
 
-<sub>Name, links and sources are not public at the moment. Available privately on request.</sub>
+[qsnchain.com](https://qsnchain.com) &nbsp;·&nbsp; [Benchmarks](https://qsnchain.com/en/tests) &nbsp;·&nbsp; [Docs](https://github.com/Vahe327/Quantum-Sharded-Network-Docs)
+
+</td></tr>
+<tr><td>
+
+### <img src="https://api.iconify.design/lucide/arrow-left-right.svg?color=%236366f1&width=20" height="20" /> &nbsp;NeuroArb &nbsp;<sub>— open source, work in progress</sub>
+
+**DEX arbitrage with flash loans**: Go backend, Rust bots for Avalanche and Sonic, own Solidity contracts and a React dashboard. Built for myself, paused for other projects — contributions are welcome.
+
+<img src="https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8" /> <img src="https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Solidity-0f172a?style=flat-square&logo=solidity&logoColor=white" /> <img src="https://img.shields.io/badge/Flash_loans-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/DEX_arbitrage-0f172a?style=flat-square" />
+
+[Code](https://github.com/Vahe327/neuroarb-open)
 
 </td></tr>
 <tr><td>
@@ -97,11 +108,11 @@ AI DeFi trading terminal inside Telegram: swaps, liquidity and yield on TON via 
 </td></tr>
 <tr><td>
 
-### <img src="https://api.iconify.design/lucide/network.svg?color=%236366f1&width=20" height="20" /> &nbsp;Nixel Chain · NeuroArb · Typex
+### <img src="https://api.iconify.design/lucide/network.svg?color=%236366f1&width=20" height="20" /> &nbsp;Nixel Chain · Typex
 
-A private Layer-1 (DAG + GHOSTDAG, ring signatures), an AI arbitrage engine and Typex — a secure messenger with a Go backend. The research side of the ecosystem.
+A private Layer-1 (DAG + GHOSTDAG, ring signatures) and Typex — a secure messenger with a Go backend. The research side of the ecosystem.
 
-<img src="https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8" /> <img src="https://img.shields.io/badge/DAG_·_GHOSTDAG-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Ring_signatures-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/AI_arbitrage-0f172a?style=flat-square" />
+<img src="https://img.shields.io/badge/Rust-0f172a?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8" /> <img src="https://img.shields.io/badge/DAG_·_GHOSTDAG-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/Ring_signatures-0f172a?style=flat-square" />
 
 </td></tr>
 </table>
@@ -112,7 +123,7 @@ Most of what I build ships from **private repositories** — around 70 of them. 
 
 I'm happy to walk you through any of it — code review over a call, architecture notes or a live demo.
 
-**Public on GitHub** — [quantix](https://github.com/Vahe327/quantix), a Solana trading platform (Raydium + Jupiter) &nbsp;·&nbsp; [wildberries_analytics](https://github.com/Vahe327/wildberries_analytics), the first analytics prototype &nbsp;·&nbsp; [PayFlow](https://github.com/Vahe327/Payment-Platform-Test), an async payment platform
+**Public on GitHub** — [neuroarb-open](https://github.com/Vahe327/neuroarb-open), DEX arbitrage with flash loans &nbsp;·&nbsp; [quantix](https://github.com/Vahe327/quantix), a Solana trading platform (Raydium + Jupiter) &nbsp;·&nbsp; [wildberries_analytics](https://github.com/Vahe327/wildberries_analytics), the first analytics prototype &nbsp;·&nbsp; [PayFlow](https://github.com/Vahe327/Payment-Platform-Test), an async payment platform
 
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%236366f1&width=20" height="20" /> &nbsp;Tech stack
 
@@ -151,7 +162,7 @@ I'm happy to walk you through any of it — code review over a call, architectur
 | **2023** | Telegram Mini Apps and TON: FunC, Tact, games with real crypto-economics |
 | **2024** | Rust, Next.js and Vue — marketplace analytics, real-time video and voice, secure messaging |
 | **2025** | Privacy and blockchain R&D: Rust, ZK, post-quantum cryptography, Layer-1 protocol work |
-| **2026** | **NixelSysteam live in production**, a post-quantum Layer-1 and a private Layer-1 launched, **Umbera live on the App Store and Google Play** |
+| **2026** | **NixelSysteam live in production**, a post-quantum Layer-1 on public testnet, a private Layer-1, **Umbera live on the App Store and Google Play** |
 
 ## <img src="https://api.iconify.design/lucide/handshake.svg?color=%236366f1&width=20" height="20" /> &nbsp;Let's work together
 
