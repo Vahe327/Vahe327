@@ -144,7 +144,7 @@ I'm happy to walk you through any of it — code review over a call, architectur
 | Year | What I was building |
 |:---|:---|
 | **2018** | Bitcoin internals — keys, addresses, entropy |
-| **2019** | First steps in backend and applied cryptography research: secp256k1, brainwallets, low-entropy keys |
+| **2019** | First steps in backend and applied cryptography: secp256k1, key generation and entropy |
 | **2020** | **Python and Go** — REST APIs, parsers and bots, PostgreSQL + Redis, high-load services |
 | **2021** | **BTCS (Bitcoin Symbiotic) — my own blockchain in C++**: daemon, wallets, mining pool, explorer, plus games and bots on the token |
 | **2022** | Smart contracts and DeFi: DEX, AMM, liquidity pools, multichain wallets, a crypto exchange platform and an OTC service |
