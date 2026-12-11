@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Vahe Aramyan — systems, cryptography, blockchain" width="100%" />
+  <img src="assets/banner-v2.svg" alt="Vahe Aramyan — systems, cryptography, blockchain" width="100%" />
 </div>
 
 <p align="center">
